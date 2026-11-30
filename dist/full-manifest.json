@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-11-29T19:21:47+00:00",
+    "built_at": "2026-11-30T01:58:21+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -890,7 +890,7 @@
             "id": "shop",
             "sites": 3,
             "available": 3,
-            "rules": 1011,
+            "rules": 1013,
             "items": [
                 {
                     "id": "babook.org",
@@ -904,7 +904,7 @@
                 },
                 {
                     "id": "ui.com",
-                    "routes": 931,
+                    "routes": 933,
                     "missing": 0
                 }
             ]
@@ -1154,7 +1154,7 @@
             "id": "torrent",
             "sites": 12,
             "available": 12,
-            "rules": 53,
+            "rules": 54,
             "items": [
                 {
                     "id": "1337x.to",
@@ -1193,7 +1193,7 @@
                 },
                 {
                     "id": "rustorka.com",
-                    "routes": 18,
+                    "routes": 19,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10235,
+    "rules_total": 10238,
     "missing_sources": []
 }
