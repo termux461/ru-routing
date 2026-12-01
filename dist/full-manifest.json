@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-01T02:24:19+00:00",
+    "built_at": "2026-12-01T21:21:35+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -1222,7 +1222,7 @@
             "id": "video",
             "sites": 14,
             "available": 14,
-            "rules": 302,
+            "rules": 303,
             "items": [
                 {
                     "id": "daramalive.life",
@@ -1286,7 +1286,7 @@
                 },
                 {
                     "id": "themoviedb.org",
-                    "routes": 58,
+                    "routes": 59,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10243,
+    "rules_total": 10244,
     "missing_sources": []
 }
