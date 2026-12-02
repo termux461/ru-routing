@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-01T21:21:35+00:00",
+    "built_at": "2026-12-02T17:30:50+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -890,7 +890,7 @@
             "id": "shop",
             "sites": 3,
             "available": 3,
-            "rules": 1014,
+            "rules": 1017,
             "items": [
                 {
                     "id": "babook.org",
@@ -904,7 +904,7 @@
                 },
                 {
                     "id": "ui.com",
-                    "routes": 934,
+                    "routes": 937,
                     "missing": 0
                 }
             ]
@@ -1222,7 +1222,7 @@
             "id": "video",
             "sites": 14,
             "available": 14,
-            "rules": 303,
+            "rules": 304,
             "items": [
                 {
                     "id": "daramalive.life",
@@ -1246,7 +1246,7 @@
                 },
                 {
                     "id": "kino.watch",
-                    "routes": 28,
+                    "routes": 29,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10244,
+    "rules_total": 10248,
     "missing_sources": []
 }
