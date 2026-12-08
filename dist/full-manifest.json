@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-07T13:41:05+00:00",
+    "built_at": "2026-12-08T03:35:19+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -394,7 +394,7 @@
             "id": "games",
             "sites": 6,
             "available": 6,
-            "rules": 148,
+            "rules": 149,
             "items": [
                 {
                     "id": "arma2",
@@ -413,7 +413,7 @@
                 },
                 {
                     "id": "itch.io",
-                    "routes": 115,
+                    "routes": 116,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10255,
+    "rules_total": 10256,
     "missing_sources": []
 }
