@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-09T01:54:13+00:00",
+    "built_at": "2026-12-09T14:58:52+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -323,7 +323,7 @@
             "id": "education",
             "sites": 7,
             "available": 7,
-            "rules": 312,
+            "rules": 313,
             "items": [
                 {
                     "id": "duolingo.com",
@@ -337,7 +337,7 @@
                 },
                 {
                     "id": "ieee.org",
-                    "routes": 103,
+                    "routes": 104,
                     "missing": 0
                 },
                 {
@@ -432,16 +432,16 @@
             "id": "hosting",
             "sites": 5,
             "available": 5,
-            "rules": 370,
+            "rules": 373,
             "items": [
                 {
                     "id": "bitninja.com",
-                    "routes": 63,
+                    "routes": 64,
                     "missing": 0
                 },
                 {
                     "id": "cloudlinux.com",
-                    "routes": 71,
+                    "routes": 73,
                     "missing": 0
                 },
                 {
@@ -913,7 +913,7 @@
             "id": "socials",
             "sites": 12,
             "available": 12,
-            "rules": 1427,
+            "rules": 1428,
             "items": [
                 {
                     "id": "4pda.to",
@@ -967,7 +967,7 @@
                 },
                 {
                     "id": "tiktok.com",
-                    "routes": 607,
+                    "routes": 608,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10259,
+    "rules_total": 10264,
     "missing_sources": []
 }
