@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-08T15:36:06+00:00",
+    "built_at": "2026-12-09T01:54:13+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -106,7 +106,7 @@
             "id": "anime",
             "sites": 18,
             "available": 18,
-            "rules": 480,
+            "rules": 481,
             "items": [
                 {
                     "id": "amedia.site",
@@ -175,7 +175,7 @@
                 },
                 {
                     "id": "myanimelist.net",
-                    "routes": 148,
+                    "routes": 149,
                     "missing": 0
                 },
                 {
@@ -488,7 +488,7 @@
             "id": "messengers",
             "sites": 6,
             "available": 6,
-            "rules": 843,
+            "rules": 844,
             "items": [
                 {
                     "id": "messenger.com",
@@ -507,7 +507,7 @@
                 },
                 {
                     "id": "viber.com",
-                    "routes": 134,
+                    "routes": 135,
                     "missing": 0
                 },
                 {
@@ -564,7 +564,7 @@
             "id": "news",
             "sites": 48,
             "available": 48,
-            "rules": 1289,
+            "rules": 1290,
             "items": [
                 {
                     "id": "agents.media",
@@ -758,7 +758,7 @@
                 },
                 {
                     "id": "svoboda.org",
-                    "routes": 140,
+                    "routes": 141,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10256,
+    "rules_total": 10259,
     "missing_sources": []
 }
