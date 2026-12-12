@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-12T05:55:42+00:00",
+    "built_at": "2026-12-12T22:21:42+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -913,7 +913,7 @@
             "id": "socials",
             "sites": 12,
             "available": 12,
-            "rules": 1428,
+            "rules": 1429,
             "items": [
                 {
                     "id": "4pda.to",
@@ -932,7 +932,7 @@
                 },
                 {
                     "id": "hornet.com",
-                    "routes": 47,
+                    "routes": 48,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10267,
+    "rules_total": 10268,
     "missing_sources": []
 }
