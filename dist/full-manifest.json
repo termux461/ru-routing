@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-12T22:21:42+00:00",
+    "built_at": "2026-12-13T10:01:43+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -432,7 +432,7 @@
             "id": "hosting",
             "sites": 5,
             "available": 5,
-            "rules": 373,
+            "rules": 374,
             "items": [
                 {
                     "id": "bitninja.com",
@@ -441,7 +441,7 @@
                 },
                 {
                     "id": "cloudlinux.com",
-                    "routes": 73,
+                    "routes": 74,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10268,
+    "rules_total": 10269,
     "missing_sources": []
 }
