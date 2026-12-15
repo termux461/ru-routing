@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-14T17:34:50+00:00",
+    "built_at": "2026-12-15T14:02:15+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -13,7 +13,7 @@
             "id": "ai",
             "sites": 17,
             "available": 17,
-            "rules": 680,
+            "rules": 681,
             "items": [
                 {
                     "id": "aistudio.google.com",
@@ -77,7 +77,7 @@
                 },
                 {
                     "id": "meta.ai",
-                    "routes": 11,
+                    "routes": 12,
                     "missing": 0
                 },
                 {
@@ -432,11 +432,11 @@
             "id": "hosting",
             "sites": 5,
             "available": 5,
-            "rules": 374,
+            "rules": 377,
             "items": [
                 {
                     "id": "bitninja.com",
-                    "routes": 64,
+                    "routes": 67,
                     "missing": 0
                 },
                 {
@@ -890,7 +890,7 @@
             "id": "shop",
             "sites": 3,
             "available": 3,
-            "rules": 1025,
+            "rules": 1027,
             "items": [
                 {
                     "id": "babook.org",
@@ -904,7 +904,7 @@
                 },
                 {
                     "id": "ui.com",
-                    "routes": 944,
+                    "routes": 946,
                     "missing": 0
                 }
             ]
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10269,
+    "rules_total": 10275,
     "missing_sources": []
 }
