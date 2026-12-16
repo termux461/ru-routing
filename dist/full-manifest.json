@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-15T14:02:15+00:00",
+    "built_at": "2026-12-16T06:59:43+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -13,7 +13,7 @@
             "id": "ai",
             "sites": 17,
             "available": 17,
-            "rules": 681,
+            "rules": 683,
             "items": [
                 {
                     "id": "aistudio.google.com",
@@ -32,7 +32,7 @@
                 },
                 {
                     "id": "claude.ai",
-                    "routes": 64,
+                    "routes": 66,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10275,
+    "rules_total": 10277,
     "missing_sources": []
 }
