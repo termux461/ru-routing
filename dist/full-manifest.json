@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-16T18:02:22+00:00",
+    "built_at": "2026-12-17T00:15:03+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -913,7 +913,7 @@
             "id": "socials",
             "sites": 12,
             "available": 12,
-            "rules": 1429,
+            "rules": 1430,
             "items": [
                 {
                     "id": "4pda.to",
@@ -967,7 +967,7 @@
                 },
                 {
                     "id": "tiktok.com",
-                    "routes": 608,
+                    "routes": 609,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10278,
+    "rules_total": 10279,
     "missing_sources": []
 }
