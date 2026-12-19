@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-19T18:30:17+00:00",
+    "built_at": "2026-12-19T22:14:43+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -204,7 +204,7 @@
             "id": "art",
             "sites": 13,
             "available": 13,
-            "rules": 173,
+            "rules": 175,
             "items": [
                 {
                     "id": "archiveofourown.org",
@@ -218,7 +218,7 @@
                 },
                 {
                     "id": "deviantart.com",
-                    "routes": 20,
+                    "routes": 22,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10279,
+    "rules_total": 10281,
     "missing_sources": []
 }
