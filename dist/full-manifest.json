@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-20T01:07:19+00:00",
+    "built_at": "2026-12-20T06:29:59+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -1222,7 +1222,7 @@
             "id": "video",
             "sites": 14,
             "available": 14,
-            "rules": 304,
+            "rules": 305,
             "items": [
                 {
                     "id": "daramalive.life",
@@ -1241,7 +1241,7 @@
                 },
                 {
                     "id": "hdrezka.ag",
-                    "routes": 46,
+                    "routes": 47,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10282,
+    "rules_total": 10283,
     "missing_sources": []
 }
