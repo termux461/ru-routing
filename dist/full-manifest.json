@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-21T09:10:46+00:00",
+    "built_at": "2026-12-21T19:07:47+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -526,7 +526,7 @@
             "id": "music",
             "sites": 6,
             "available": 6,
-            "rules": 296,
+            "rules": 297,
             "items": [
                 {
                     "id": "deezer.com",
@@ -535,7 +535,7 @@
                 },
                 {
                     "id": "last.fm",
-                    "routes": 18,
+                    "routes": 19,
                     "missing": 0
                 },
                 {
@@ -812,7 +812,7 @@
             "id": "porn",
             "sites": 14,
             "available": 14,
-            "rules": 203,
+            "rules": 205,
             "items": [
                 {
                     "id": "beeg.com",
@@ -826,7 +826,7 @@
                 },
                 {
                     "id": "hqporner.com",
-                    "routes": 4,
+                    "routes": 6,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10285,
+    "rules_total": 10288,
     "missing_sources": []
 }
