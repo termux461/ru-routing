@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-23T02:30:13+00:00",
+    "built_at": "2026-12-23T10:17:31+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -432,7 +432,7 @@
             "id": "hosting",
             "sites": 5,
             "available": 5,
-            "rules": 378,
+            "rules": 379,
             "items": [
                 {
                     "id": "bitninja.com",
@@ -446,7 +446,7 @@
                 },
                 {
                     "id": "godaddy.com",
-                    "routes": 182,
+                    "routes": 183,
                     "missing": 0
                 },
                 {
@@ -890,7 +890,7 @@
             "id": "shop",
             "sites": 3,
             "available": 3,
-            "rules": 1049,
+            "rules": 1050,
             "items": [
                 {
                     "id": "babook.org",
@@ -904,7 +904,7 @@
                 },
                 {
                     "id": "ui.com",
-                    "routes": 968,
+                    "routes": 969,
                     "missing": 0
                 }
             ]
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10308,
+    "rules_total": 10310,
     "missing_sources": []
 }
