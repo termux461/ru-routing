@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-22T22:05:01+00:00",
+    "built_at": "2026-12-23T02:30:13+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -465,7 +465,7 @@
             "id": "jetbrains",
             "sites": 3,
             "available": 3,
-            "rules": 129,
+            "rules": 130,
             "items": [
                 {
                     "id": "jetbrains.com",
@@ -479,7 +479,7 @@
                 },
                 {
                     "id": "jetbrains@grazie.ai",
-                    "routes": 38,
+                    "routes": 39,
                     "missing": 0
                 }
             ]
@@ -890,7 +890,7 @@
             "id": "shop",
             "sites": 3,
             "available": 3,
-            "rules": 1042,
+            "rules": 1049,
             "items": [
                 {
                     "id": "babook.org",
@@ -904,7 +904,7 @@
                 },
                 {
                     "id": "ui.com",
-                    "routes": 961,
+                    "routes": 968,
                     "missing": 0
                 }
             ]
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10300,
+    "rules_total": 10308,
     "missing_sources": []
 }
