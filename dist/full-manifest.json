@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-24T11:37:38+00:00",
+    "built_at": "2026-12-24T18:51:49+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -890,7 +890,7 @@
             "id": "shop",
             "sites": 3,
             "available": 3,
-            "rules": 1070,
+            "rules": 1074,
             "items": [
                 {
                     "id": "babook.org",
@@ -904,7 +904,7 @@
                 },
                 {
                     "id": "ui.com",
-                    "routes": 989,
+                    "routes": 993,
                     "missing": 0
                 }
             ]
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10330,
+    "rules_total": 10334,
     "missing_sources": []
 }
