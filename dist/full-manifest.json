@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-25T14:05:22+00:00",
+    "built_at": "2026-12-25T19:55:33+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -564,7 +564,7 @@
             "id": "news",
             "sites": 48,
             "available": 48,
-            "rules": 1291,
+            "rules": 1292,
             "items": [
                 {
                     "id": "agents.media",
@@ -678,7 +678,7 @@
                 },
                 {
                     "id": "kavkaz-uzel.eu",
-                    "routes": 10,
+                    "routes": 11,
                     "missing": 0
                 },
                 {
@@ -890,7 +890,7 @@
             "id": "shop",
             "sites": 3,
             "available": 3,
-            "rules": 1093,
+            "rules": 1097,
             "items": [
                 {
                     "id": "babook.org",
@@ -904,7 +904,7 @@
                 },
                 {
                     "id": "ui.com",
-                    "routes": 1012,
+                    "routes": 1016,
                     "missing": 0
                 }
             ]
@@ -913,7 +913,7 @@
             "id": "socials",
             "sites": 12,
             "available": 12,
-            "rules": 1430,
+            "rules": 1431,
             "items": [
                 {
                     "id": "4pda.to",
@@ -962,7 +962,7 @@
                 },
                 {
                     "id": "snapchat.com",
-                    "routes": 117,
+                    "routes": 118,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10354,
+    "rules_total": 10360,
     "missing_sources": []
 }
