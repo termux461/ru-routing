@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-26T18:55:42+00:00",
+    "built_at": "2026-12-26T22:50:17+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -564,7 +564,7 @@
             "id": "news",
             "sites": 48,
             "available": 48,
-            "rules": 1292,
+            "rules": 1294,
             "items": [
                 {
                     "id": "agents.media",
@@ -688,7 +688,7 @@
                 },
                 {
                     "id": "krymr.com",
-                    "routes": 147,
+                    "routes": 148,
                     "missing": 0
                 },
                 {
@@ -748,7 +748,7 @@
                 },
                 {
                     "id": "radiosvoboda.org",
-                    "routes": 156,
+                    "routes": 157,
                     "missing": 0
                 },
                 {
@@ -890,7 +890,7 @@
             "id": "shop",
             "sites": 3,
             "available": 3,
-            "rules": 1114,
+            "rules": 1115,
             "items": [
                 {
                     "id": "babook.org",
@@ -904,7 +904,7 @@
                 },
                 {
                     "id": "ui.com",
-                    "routes": 1033,
+                    "routes": 1034,
                     "missing": 0
                 }
             ]
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10377,
+    "rules_total": 10380,
     "missing_sources": []
 }
