@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-28T11:43:36+00:00",
+    "built_at": "2026-12-28T22:35:56+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -432,11 +432,11 @@
             "id": "hosting",
             "sites": 5,
             "available": 5,
-            "rules": 379,
+            "rules": 380,
             "items": [
                 {
                     "id": "bitninja.com",
-                    "routes": 67,
+                    "routes": 68,
                     "missing": 0
                 },
                 {
@@ -564,7 +564,7 @@
             "id": "news",
             "sites": 48,
             "available": 48,
-            "rules": 1294,
+            "rules": 1295,
             "items": [
                 {
                     "id": "agents.media",
@@ -758,7 +758,7 @@
                 },
                 {
                     "id": "svoboda.org",
-                    "routes": 141,
+                    "routes": 142,
                     "missing": 0
                 },
                 {
@@ -890,7 +890,7 @@
             "id": "shop",
             "sites": 3,
             "available": 3,
-            "rules": 1138,
+            "rules": 1143,
             "items": [
                 {
                     "id": "babook.org",
@@ -904,7 +904,7 @@
                 },
                 {
                     "id": "ui.com",
-                    "routes": 1057,
+                    "routes": 1062,
                     "missing": 0
                 }
             ]
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10403,
+    "rules_total": 10410,
     "missing_sources": []
 }
