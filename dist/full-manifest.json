@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2026-12-29T04:40:36+00:00",
+    "built_at": "2026-12-29T13:38:00+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -564,7 +564,7 @@
             "id": "news",
             "sites": 48,
             "available": 48,
-            "rules": 1295,
+            "rules": 1296,
             "items": [
                 {
                     "id": "agents.media",
@@ -598,7 +598,7 @@
                 },
                 {
                     "id": "currenttime.tv",
-                    "routes": 172,
+                    "routes": 173,
                     "missing": 0
                 },
                 {
@@ -890,7 +890,7 @@
             "id": "shop",
             "sites": 3,
             "available": 3,
-            "rules": 1146,
+            "rules": 1148,
             "items": [
                 {
                     "id": "babook.org",
@@ -904,7 +904,7 @@
                 },
                 {
                     "id": "ui.com",
-                    "routes": 1065,
+                    "routes": 1067,
                     "missing": 0
                 }
             ]
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10413,
+    "rules_total": 10416,
     "missing_sources": []
 }
