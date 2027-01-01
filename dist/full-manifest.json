@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "built_at": "2027-01-01T02:47:59+00:00",
+    "built_at": "2027-01-01T11:16:26+00:00",
     "portal_index_revision": "ae442d03331bd79bce03558bbf03322d39b34f47",
     "source": "https://iplist.opencck.org/",
     "source_fields": [
@@ -890,7 +890,7 @@
             "id": "shop",
             "sites": 3,
             "available": 3,
-            "rules": 1168,
+            "rules": 1170,
             "items": [
                 {
                     "id": "babook.org",
@@ -904,7 +904,7 @@
                 },
                 {
                     "id": "ui.com",
-                    "routes": 1087,
+                    "routes": 1089,
                     "missing": 0
                 }
             ]
@@ -981,7 +981,7 @@
             "id": "tools",
             "sites": 33,
             "available": 33,
-            "rules": 1609,
+            "rules": 1610,
             "items": [
                 {
                     "id": "9proxy.com",
@@ -1045,7 +1045,7 @@
                 },
                 {
                     "id": "fatsecret.com",
-                    "routes": 19,
+                    "routes": 20,
                     "missing": 0
                 },
                 {
@@ -1316,6 +1316,6 @@
         }
     ],
     "sites_total": 229,
-    "rules_total": 10439,
+    "rules_total": 10442,
     "missing_sources": []
 }
